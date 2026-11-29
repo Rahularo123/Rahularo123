@@ -23,6 +23,9 @@ I am Rahul, a computer science undergraduate from TIET, Patiala. My major intere
 ![React](https://img.shields.io/badge/React-20232A?style=flat\&logo=react\&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat\&logo=node.js\&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat\&logo=express\&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat\&logo=springboot\&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat\&logo=fastapi\&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat\&logo=mongoose\&logoColor=white)
 
 ### Databases
 
@@ -49,6 +52,30 @@ I am Rahul, a computer science undergraduate from TIET, Patiala. My major intere
 
 ## 🚀 Highlighted Projects
 
+### 🛡️ AURA-IoMT — Explainable KAN Digital Twin for Zero-Day IDS
+An intrinsically explainable Behavioral Digital Twin and zero-day intrusion detection system for Internet of Medical Things (IoMT) networks.
+
+**Tech:** Python • PyTorch • Kolmogorov-Arnold Networks (KAN) • FastAPI • Scikit-Learn • Matplotlib
+
+- Implemented a custom `KANLinear` layer from scratch in PyTorch using Cox-de Boor cubic B-splines to build a semi-supervised Digital Twin autoencoder (`1,404` parameters) trained exclusively on benign patient vitals and network telemetry.
+- Built a FastAPI inference backend and real-time Clinical SOC dashboard with per-feature reconstruction residual attribution and learned B-spline visualizations, achieving 99.25% accuracy and 1.000 ROC-AUC on a 25,000-sample synthetic cyber-physical IoMT benchmark.
+
+💻 **Repository:** [https://github.com/Rahularo123/kan-implemented-ids-digital-twin](https://github.com/Rahularo123/kan-implemented-ids-digital-twin)
+
+---
+
+### 🎟️ Joy Events — Conference Registration & Operations Platform
+A full-stack onsite conference registration, badge printing, privilege redemption, and CME tracking platform.
+
+**Tech:** Java 21 • Spring Boot • Spring Data JPA • H2 Database • OpenPDF • ZXing • WebRTC • Bootstrap 5
+
+- Engineered a multi-module Spring Boot backend (10 controllers, 11 services, 13 JPA entities) supporting bulk CSV delegate onboarding, 4×6 thermal badge calibration and PDF generation with ZXing QR codes, and dynamic A4 CME certificates.
+- Built a mobile QR counter scanner with anti-passback validation and Web Audio feedback, live auditorium occupancy and CME credit tracking, WebRTC webcam attendance capture, scanning matrix exports, and an E-Poster gallery.
+
+💻 **Repository:** [https://github.com/Rahularo123/conference-event-management](https://github.com/Rahularo123/conference-event-management)
+
+---
+
 ### 🔍 Structural Defect Detection using YOLOv8
 An object detection model developed to recognize structural anomalies from image datasets.
 
@@ -58,16 +85,3 @@ An object detection model developed to recognize structural anomalies from image
 - Trained a YOLOv8m object detection model for 100 epochs, achieving 90.7% mAP@50, 85.1% precision, and 84.6% recall on the validation set.
 
 💻 **Repository:** [https://github.com/Rahularo123/ObjectDetection-civil](https://github.com/Rahularo123/ObjectDetection-civil)
-
----
-
-### 🎓 Student Management System (StuMS)
-A full-stack platform built to manage and persist student, course, and attendance records.
-
-**Tech:** React • Express.js • MongoDB • Mongoose • Context API • REST APIs
-
-- Built a full-stack student/course/attendance management platform with a React frontend (nested routing, protected layouts, and global auth state via Context API) and an Express.js REST backend.
-- Designed MongoDB (Atlas) schemas via Mongoose and implemented full CRUD API routes to persist course, student, and attendance data, replacing in-memory state with permanent database storage.
-
-💻 **Repository:** [https://github.com/Rahularo123/StuMs-project](https://github.com/Rahularo123/StuMs-project)
-
