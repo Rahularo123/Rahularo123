@@ -57,7 +57,7 @@ An intrinsically explainable Behavioral Digital Twin and zero-day intrusion dete
 
 **Tech:** Python • PyTorch • Kolmogorov-Arnold Networks (KAN) • FastAPI • Scikit-Learn • Matplotlib
 
-- Implemented a custom `KANLinear` layer from scratch in PyTorch using Cox-de Boor cubic B-splines to build a semi-supervised Digital Twin autoencoder (`1,404` parameters) trained exclusively on benign patient vitals and network telemetry.
+- Implemented a custom `KANLinear` layer in PyTorch using Cox-de Boor cubic B-splines to build a semi-supervised Digital Twin autoencoder (`1,404` parameters) trained exclusively on benign patient vitals and network telemetry.
 - Built a FastAPI inference backend and real-time Clinical SOC dashboard with per-feature reconstruction residual attribution and learned B-spline visualizations, achieving 99.25% accuracy and 1.000 ROC-AUC on a 25,000-sample synthetic cyber-physical IoMT benchmark.
 
 💻 **Repository:** [https://github.com/Rahularo123/kan-implemented-ids-digital-twin](https://github.com/Rahularo123/kan-implemented-ids-digital-twin)
