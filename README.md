@@ -85,3 +85,15 @@ An object detection model developed to recognize structural anomalies from image
 - Trained a YOLOv8m object detection model for 100 epochs, achieving 90.7% mAP@50, 85.1% precision, and 84.6% recall on the validation set.
 
 💻 **Repository:** [https://github.com/Rahularo123/ObjectDetection-civil](https://github.com/Rahularo123/ObjectDetection-civil)
+
+---
+
+### 🔐 PhishGuard — AI-Powered Phishing URL Detector
+A full-stack MERN and Python ML threat-intelligence web app that evaluates suspicious URLs in real time with explainable security flags.
+
+**Tech:** React • Node.js • Express • MongoDB Atlas • Python • Flask • Scikit-Learn • Google Safe Browsing API
+
+- Built a hybrid detection pipeline combining a `RandomForestClassifier` trained on 26 URL lexical/TLD features with live Google Safe Browsing API v4 lookups, IDN Punycode (`xn--`) and mixed-script homoglyph detection, and Levenshtein brand-impersonation checks across 50+ targeted domains.
+- Implemented concurrent RDAP domain-age verification and live SSL/TLS handshake certificate forensics (`ThreadPoolExecutor`) behind an Express + JWT-authenticated REST API and a React dashboard with risk scoring, severity flags, and scan history.
+
+💻 **Repository:** [https://github.com/Rahularo123/phishing-url-detector](https://github.com/Rahularo123/phishing-url-detector)
